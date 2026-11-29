@@ -542,7 +542,7 @@
 // import "./graph/leetcode/hard/findShortestCycle";
 // import "./graph/leetcode/hard/magnificentSets";
 // import "./graph/leetcode/hard/longestCycle";
-// import "./graph/leetcode/hard/friendRequests";
+import "./graph/leetcode/hard/friendRequests";
 // import "./graph/leetcode/hard/distanceLimitedPathsExist";
 // import "./graph/leetcode/hard/numberOfGoodPaths";
 // import "./graph/leetcode/hard/pathExistenceQueries";
@@ -761,7 +761,7 @@
 // import "./greedy/leetcode/medium/maxSumOfSquares";
 // import "./greedy/leetcode/medium/minimizeSum";
 // import "./greedy/leetcode/medium/minimumCost";
-import "./greedy/leetcode/medium/maximumSaleItems";
+// import "./greedy/leetcode/medium/maximumSaleItems";
 // import "./greedy/leetcode/easy/minimumBoxes";
 // import "./greedy/leetcode/easy/maxDistance";
 // import "./greedy/leetcode/easy/minimumCost";
