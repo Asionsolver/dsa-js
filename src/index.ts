@@ -542,7 +542,7 @@
 // import "./graph/leetcode/hard/findShortestCycle";
 // import "./graph/leetcode/hard/magnificentSets";
 // import "./graph/leetcode/hard/longestCycle";
-import "./graph/leetcode/hard/friendRequests";
+// import "./graph/leetcode/hard/friendRequests";
 // import "./graph/leetcode/hard/distanceLimitedPathsExist";
 // import "./graph/leetcode/hard/numberOfGoodPaths";
 // import "./graph/leetcode/hard/pathExistenceQueries";
@@ -866,6 +866,7 @@ import "./graph/leetcode/hard/friendRequests";
 // import "./simulation/leetcode/medium/rotateGrid";
 // import "./simulation/leetcode/medium/processStr";
 // import "./simulation/leetcode/medium/gcdSum";
+import "./simulation/leetcode/medium/Cashier";
 // import "./simulation/leetcode/hard/processStr";
 // ! Simulation End
 /**********************************************/
