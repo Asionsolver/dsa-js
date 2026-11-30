@@ -57,13 +57,61 @@ The elements of product are unique.
 At most 1000 calls will be made to getBill.
 Answers within 10-5 of the actual value will be accepted.
 */
+// Brute force approach: O(m * n) time complexity, where m is the number of products in the bill and n is the number of products in the store. This is because for each product in the bill, we are searching through the list of products in the store to find its price.
+// class Cashier {
+//   private n: number;
+//   private discount: number;
+//   private products: number[];
+//   private prices: number[];
+//   private customerCount: number;
 
+//   constructor(
+//     n: number,
+//     discount: number,
+//     products: number[],
+//     prices: number[],
+//   ) {
+//     // Store configuration and product arrays directly without preprocessing.
+//     this.n = n;
+//     this.discount = discount;
+//     this.products = products;
+//     this.prices = prices;
+//     this.customerCount = 0;
+//   }
+
+//   getBill(product: number[], amount: number[]): number {
+//     // Increment customer count for every new bill.
+//     this.customerCount++;
+//     let totalBill = 0;
+
+//     // Iterate through each item purchased by the customer.
+//     for (let j = 0; j < product.length; j++) {
+//       const targetProductId = product[j];
+
+//       // Linearly search the products array to find the matching price.
+//       for (let i = 0; i < this.products.length; i++) {
+//         if (this.products[i] === targetProductId) {
+//           totalBill += this.prices[i] * amount[j];
+//           break;
+//         }
+//       }
+//     }
+
+//     // Apply discount if this is every nth customer.
+//     if (this.customerCount % this.n === 0) {
+//       totalBill = totalBill * ((100 - this.discount) / 100);
+//     }
+
+//     return totalBill;
+//   }
+// }
+
+// Optimized approach: O(m) time complexity, where m is the number of products in the bill. This is because we are using a Hash Map to store product prices for O(1) lookup, eliminating the need for linear search through the products array.
 class Cashier {
   private n: number;
   private discount: number;
-  private products: number[];
-  private prices: number[];
   private customerCount: number;
+  private priceMap: Map<number, number>;
 
   constructor(
     n: number,
@@ -71,38 +119,35 @@ class Cashier {
     products: number[],
     prices: number[],
   ) {
-    // Store configuration and product arrays directly without preprocessing.
     this.n = n;
     this.discount = discount;
-    this.products = products;
-    this.prices = prices;
     this.customerCount = 0;
+
+    // Build a Hash Map mapping each product ID to its price for O(1) lookup.
+    this.priceMap = new Map<number, number>();
+    for (let i = 0; i < products.length; i++) {
+      this.priceMap.set(products[i], prices[i]);
+    }
   }
 
   getBill(product: number[], amount: number[]): number {
-    // Increment customer count for every new bill.
+    // Track the current customer number.
     this.customerCount++;
-    let totalBill = 0;
 
-    // Iterate through each item purchased by the customer.
-    for (let j = 0; j < product.length; j++) {
-      const targetProductId = product[j];
+    let subtotal = 0;
 
-      // Linearly search the products array to find the matching price.
-      for (let i = 0; i < this.products.length; i++) {
-        if (this.products[i] === targetProductId) {
-          totalBill += this.prices[i] * amount[j];
-          break;
-        }
-      }
+    // Calculate the subtotal using direct O(1) price lookups.
+    for (let i = 0; i < product.length; i++) {
+      const productPrice = this.priceMap.get(product[i])!;
+      subtotal += productPrice * amount[i];
     }
 
-    // Apply discount if this is every nth customer.
+    // Apply the percentage discount to every nth customer.
     if (this.customerCount % this.n === 0) {
-      totalBill = totalBill * ((100 - this.discount) / 100);
+      return subtotal * ((100 - this.discount) / 100);
     }
 
-    return totalBill;
+    return subtotal;
   }
 }
 
