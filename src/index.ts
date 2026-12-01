@@ -780,6 +780,7 @@
 // import "./binary-search/leetcode/medium/minDays";
 // import "./binary-search/leetcode/medium/findMin";
 // import "./binary-search/leetcode/medium/search";
+import "./binary-search/leetcode/medium/nthUglyNumber";
 // import "./binary-search/leetcode/easy/countNegatives";
 // import "./binary-search/leetcode/easy/nextGreatestLetter";
 // import "./binary-search/leetcode/easy/nextGreatestLetter";
@@ -866,7 +867,7 @@
 // import "./simulation/leetcode/medium/rotateGrid";
 // import "./simulation/leetcode/medium/processStr";
 // import "./simulation/leetcode/medium/gcdSum";
-import "./simulation/leetcode/medium/Cashier";
+// import "./simulation/leetcode/medium/Cashier";
 // import "./simulation/leetcode/hard/processStr";
 // ! Simulation End
 /**********************************************/
