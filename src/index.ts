@@ -532,6 +532,7 @@
 // import "./graph/leetcode/medium/minSwaps";
 // import "./graph/leetcode/medium/countIslands";
 // import "./graph/leetcode/medium/countServers";
+import "./graph/leetcode/medium/smallestStringWithSwaps";
 // import "./graph/leetcode/hard/findAllPeople";
 // import "./graph/leetcode/hard/minCost";
 // import "./graph/leetcode/hard/minimumCost";
@@ -780,7 +781,7 @@
 // import "./binary-search/leetcode/medium/minDays";
 // import "./binary-search/leetcode/medium/findMin";
 // import "./binary-search/leetcode/medium/search";
-import "./binary-search/leetcode/medium/nthUglyNumber";
+// import "./binary-search/leetcode/medium/nthUglyNumber";
 // import "./binary-search/leetcode/easy/countNegatives";
 // import "./binary-search/leetcode/easy/nextGreatestLetter";
 // import "./binary-search/leetcode/easy/nextGreatestLetter";
