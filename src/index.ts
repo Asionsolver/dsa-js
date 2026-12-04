@@ -99,6 +99,7 @@
 // import "./twoPointer/leetcode/easy/flipSubmatrix";
 // import "./twoPointer/leetcode/easy/getCommon";
 // import "./twoPointer/leetcode/easy/isPalindrome";
+import "./twoPointer/leetcode/easy/firstMatchingIndex";
 // import "./twoPointer/leetcode/medium/nextGreaterElement";
 // import "./twoPointer/leetcode/medium/intervalIntersection";
 // import "./twoPointer/leetcode/medium/partitionLabels";
@@ -547,7 +548,7 @@
 // import "./graph/leetcode/hard/distanceLimitedPathsExist";
 // import "./graph/leetcode/hard/numberOfGoodPaths";
 // import "./graph/leetcode/hard/pathExistenceQueries";
-import "./graph/leetcode/hard/sortItems";
+// import "./graph/leetcode/hard/sortItems";
 // ! Graph file end
 /**********************************************/
 
