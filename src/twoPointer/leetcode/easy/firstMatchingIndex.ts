@@ -8,7 +8,6 @@ Return the smallest index i such that s[i] == s[n - i - 1].
 If no such index exists, return -1.
 */
 
-
 /**
 Example 1:
 
@@ -47,7 +46,6 @@ Explanation:
 Therefore, no valid index exists, so the answer is -1.
 */
 
-
 /**
 Constraints:
 
@@ -55,25 +53,46 @@ Constraints:
 s consists of lowercase English letters.
 */
 
-
 // Brute Force Approach
+// function firstMatchingIndex(s: string): number {
+//     const n = s.length;
+
+//     // Create a reversed copy of the string to align characters from both ends.
+//     const reversed = s.split("").reverse().join("");
+
+//     // Scan the entire string from left to right to find the smallest matching index.
+//     for (let i = 0; i < n; i++) {
+//         // Compare the character at index i in both the original and reversed strings.
+//         if (s[i] === reversed[i]) {
+//             return i;
+//         }
+//     }
+
+//     // Return -1 if no matching character is found at any index.
+//     return -1;
+// };
+
+// Optimized Two Pointer Approach
 function firstMatchingIndex(s: string): number {
-    const n = s.length;
+  // Initialize two pointers at both ends of the string.
+  let left = 0;
+  let right = s.length - 1;
 
-    // Create a reversed copy of the string to align characters from both ends.
-    const reversed = s.split("").reverse().join("");
-
-    // Scan the entire string from left to right to find the smallest matching index.
-    for (let i = 0; i < n; i++) {
-        // Compare the character at index i in both the original and reversed strings.
-        if (s[i] === reversed[i]) {
-            return i;
-        }
+  // Move inward until the pointers meet or cross each other.
+  while (left <= right) {
+    // If characters at both ends match, left is guaranteed to be the smallest index.
+    if (s[left] === s[right]) {
+      return left;
     }
 
-    // Return -1 if no matching character is found at any index.
-    return -1;
-};
+    // Move both pointers toward the center for the next comparison.
+    left++;
+    right--;
+  }
+
+  // Return -1 if no symmetric pair of characters matched.
+  return -1;
+}
 
 // Example usage:
 const s1 = "abcacbd";
