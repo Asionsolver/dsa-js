@@ -474,6 +474,7 @@
 // import "./sliding-window/leetcode/hard/validSubstringCount";
 // import "./sliding-window/leetcode/hard/maximumRobots";
 // import "./sliding-window/leetcode/hard/smallestRange";
+import "./sliding-window/leetcode/hard/matchReplacement";
 // import "./sliding-window/problem/smallestDistinctWindow";
 // ! Sliding Window End
 /**********************************************/
@@ -830,7 +831,7 @@
 // import "./prefix-sum/leetcode/medium/numberOfSets";
 // import "./prefix-sum/leetcode/medium/numOfSubarrays";
 // import "./prefix-sum/leetcode/medium/ProductOfNumbers";
-import "./prefix-sum/leetcode/medium/minimumAverageDifference";
+// import "./prefix-sum/leetcode/medium/minimumAverageDifference";
 // import "./prefix-sum/leetcode/hard/numberOfStableArrays";
 // import "./prefix-sum/leetcode/hard/canPartitionGrid";
 // import "./prefix-sum/leetcode/hard/possibleToStamp";
