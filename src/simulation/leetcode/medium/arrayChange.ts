@@ -47,27 +47,53 @@ operations[i][1] will not exist in nums when applying the ith operation.
 */
 
 // Brute Force Approach: O(n * m) time complexity, O(1) space complexity
+// function arrayChange(nums: number[], operations: number[][]): number[] {
+//   // Iterate through each operation one by one.
+//   for (let i = 0; i < operations.length; i++) {
+//     const oldValue = operations[i][0];
+//     const newValue = operations[i][1];
+
+//     // Scan the array to find the index of oldValue.
+//     for (let j = 0; j < nums.length; j++) {
+//       if (nums[j] === oldValue) {
+//         // Replace oldValue with newValue at the found index.
+//         nums[j] = newValue;
+
+//         // Stop searching since all elements are distinct.
+//         break;
+//       }
+//     }
+//   }
+
+//   return nums;
+// }
+
+// Optimized Approach: O(n + m) time complexity, O(n) space complexity
 function arrayChange(nums: number[], operations: number[][]): number[] {
-  // Iterate through each operation one by one.
-  for (let i = 0; i < operations.length; i++) {
-    const oldValue = operations[i][0];
-    const newValue = operations[i][1];
+  // Store each number's current index in the array for O(1) lookup.
+  const valueToIndex = new Map<number, number>();
 
-    // Scan the array to find the index of oldValue.
-    for (let j = 0; j < nums.length; j++) {
-      if (nums[j] === oldValue) {
-        // Replace oldValue with newValue at the found index.
-        nums[j] = newValue;
+  for (let i = 0; i < nums.length; i++) {
+    valueToIndex.set(nums[i], i);
+  }
 
-        // Stop searching since all elements are distinct.
-        break;
-      }
-    }
+  // Apply each replacement operation sequentially.
+  for (const [oldValue, newValue] of operations) {
+    // Retrieve the current index of the value to be replaced.
+    const targetIndex = valueToIndex.get(oldValue)!;
+
+    // Update the array directly at that index.
+    nums[targetIndex] = newValue;
+
+    // Remove the old value from the map to keep space O(n) and state accurate.
+    valueToIndex.delete(oldValue);
+
+    // Map the new value to the same index for future operations.
+    valueToIndex.set(newValue, targetIndex);
   }
 
   return nums;
 }
-
 // Example usage:
 const nums1 = [1, 2, 4, 6];
 const operations1 = [
