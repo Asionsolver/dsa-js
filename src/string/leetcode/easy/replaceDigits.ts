@@ -43,27 +43,48 @@ shift(s[i-1], s[i]) <= 'z' for all odd indices i.
 */
 
 // Brute force approach
+// function replaceDigits(s: string): string {
+//   // Store the lowercase English alphabet to find shifted characters.
+//   const alphabet = "abcdefghijklmnopqrstuvwxyz";
+//   let result = s;
+
+//   for (let i = 0; i < result.length; i++) {
+//     // Check if the current index is odd.
+//     if (i % 2 !== 0) {
+//       const prevChar = result[i - 1];
+//       const shiftAmount = Number(result[i]);
+
+//       // Find the position of the previous character in the alphabet.
+//       const prevIndex = alphabet.indexOf(prevChar);
+//       const newChar = alphabet[prevIndex + shiftAmount];
+
+//       // Rebuild the string by slicing before and after the current odd index.
+//       result = result.slice(0, i) + newChar + result.slice(i + 1);
+//     }
+//   }
+
+//   return result;
+// }
+
+// Optimized approach
 function replaceDigits(s: string): string {
-  // Store the lowercase English alphabet to find shifted characters.
-  const alphabet = "abcdefghijklmnopqrstuvwxyz";
-  let result = s;
+  // Convert the immutable string into a mutable character array for O(1) updates.
+  const chars: string[] = s.split("");
 
-  for (let i = 0; i < result.length; i++) {
-    // Check if the current index is odd.
-    if (i % 2 !== 0) {
-      const prevChar = result[i - 1];
-      const shiftAmount = Number(result[i]);
+  // Iterate only over odd indices starting from 1, incrementing by 2 each step.
+  for (let i = 1; i < chars.length; i += 2) {
+    // Get the ASCII code of the previous lowercase letter.
+    const prevCharCode = chars[i - 1].charCodeAt(0);
 
-      // Find the position of the previous character in the alphabet.
-      const prevIndex = alphabet.indexOf(prevChar);
-      const newChar = alphabet[prevIndex + shiftAmount];
+    // Convert the digit character into its numeric value.
+    const shiftAmount = chars[i].charCodeAt(0) - 48; // '0' has ASCII code 48
 
-      // Rebuild the string by slicing before and after the current odd index.
-      result = result.slice(0, i) + newChar + result.slice(i + 1);
-    }
+    // Calculate the new character using ASCII arithmetic and update in place.
+    chars[i] = String.fromCharCode(prevCharCode + shiftAmount);
   }
 
-  return result;
+  // Join the character array back into a single string.
+  return chars.join("");
 }
 
 // Example usage:
