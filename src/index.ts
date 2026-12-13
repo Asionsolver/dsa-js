@@ -415,6 +415,7 @@
 // import "./string/leetcode/easy/numOfStrings";
 // import "./string/leetcode/easy/maxDepth";
 // import "./string/leetcode/easy/checkString";
+import "./string/leetcode/easy/replaceDigits";
 
 // ! String End
 /**********************************************/
@@ -493,7 +494,7 @@
 // import "./heap/maxHeaps";
 // import "./heap/leetcode/hard/findSomeTwo";
 // import "./heap/leetcode/easy/minimumPairRemoval";
-import "./heap/leetcode/easy/maxProduct";
+// import "./heap/leetcode/easy/maxProduct";
 // import "./heap/leetcode/medium/minCost";
 // import "./heap/leetcode/medium/minGroups";
 // import "./heap/leetcode/medium/getOrder";
