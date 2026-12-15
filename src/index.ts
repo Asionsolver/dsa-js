@@ -77,6 +77,7 @@
 // import "./array/2d-array/leetcode/medium/maxMatrixSum";
 // import "./array/2d-array/leetcode/medium/minAbsDiff";
 // import "./array/2d-array/leetcode/medium/countWays";
+import "./array/2d-array/leetcode/medium/findFarmland";
 // import "./array/2d-array/leetcode/hard/numberOfPaths";
 // import "./array/2d-array/leetcode/easy/numSpecial";
 // import "./array/2d-array/leetcode/easy/findRotation";
@@ -684,7 +685,7 @@
 // import "./dp/leetcode/hard/isMatch";
 // import "./dp/leetcode/hard/maxSelectedElements";
 // import "./dp/leetcode/hard/minimumChanges";
-import "./dp/leetcode/hard/countPyramids";
+// import "./dp/leetcode/hard/countPyramids";
 // import "./dp/leetcode/medium/maximumProfit";
 // import "./dp/leetcode/medium/maximumAmount";
 // import "./dp/leetcode/medium/findMaxForm";
