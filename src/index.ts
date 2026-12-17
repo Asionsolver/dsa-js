@@ -835,7 +835,8 @@
 // import "./prefix-sum/leetcode/medium/numOfSubarrays";
 // import "./prefix-sum/leetcode/medium/ProductOfNumbers";
 // import "./prefix-sum/leetcode/medium/minimumAverageDifference";
-import "./prefix-sum/leetcode/medium/longestSubarray";
+// import "./prefix-sum/leetcode/medium/longestSubarray";
+import "./prefix-sum/leetcode/medium/longestArithmetic";
 // import "./prefix-sum/leetcode/hard/numberOfStableArrays";
 // import "./prefix-sum/leetcode/hard/canPartitionGrid";
 // import "./prefix-sum/leetcode/hard/possibleToStamp";
