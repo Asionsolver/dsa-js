@@ -836,13 +836,14 @@
 // import "./prefix-sum/leetcode/medium/ProductOfNumbers";
 // import "./prefix-sum/leetcode/medium/minimumAverageDifference";
 // import "./prefix-sum/leetcode/medium/longestSubarray";
-import "./prefix-sum/leetcode/medium/longestArithmetic";
+// import "./prefix-sum/leetcode/medium/longestArithmetic";
 // import "./prefix-sum/leetcode/hard/numberOfStableArrays";
 // import "./prefix-sum/leetcode/hard/canPartitionGrid";
 // import "./prefix-sum/leetcode/hard/possibleToStamp";
 // import "./prefix-sum/leetcode/hard/maxFrequency";
 // import "./prefix-sum/leetcode/hard/countMajoritySubarrays";
 // import "./prefix-sum/leetcode/hard/gcdValues";
+import "./prefix-sum/leetcode/hard/minimumCost";
 // ! Prefix Sum End
 /**********************************************/
 
