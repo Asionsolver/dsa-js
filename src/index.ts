@@ -101,6 +101,7 @@
 // import "./twoPointer/leetcode/easy/getCommon";
 // import "./twoPointer/leetcode/easy/isPalindrome";
 // import "./twoPointer/leetcode/easy/firstMatchingIndex";
+import "./twoPointer/leetcode/easy/isPrefixString";
 // import "./twoPointer/leetcode/medium/nextGreaterElement";
 // import "./twoPointer/leetcode/medium/intervalIntersection";
 // import "./twoPointer/leetcode/medium/partitionLabels";
@@ -843,7 +844,7 @@
 // import "./prefix-sum/leetcode/hard/maxFrequency";
 // import "./prefix-sum/leetcode/hard/countMajoritySubarrays";
 // import "./prefix-sum/leetcode/hard/gcdValues";
-import "./prefix-sum/leetcode/hard/minimumCost";
+// import "./prefix-sum/leetcode/hard/minimumCost";
 // ! Prefix Sum End
 /**********************************************/
 
