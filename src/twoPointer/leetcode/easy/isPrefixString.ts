@@ -34,23 +34,47 @@ words[i] and s consist of only lowercase English letters.
 */
 
 // Brute Force Approach
+// function isPrefixString(s: string, words: string[]): boolean {
+//   for (let k = 0; k < words.length; k++) {
+//     // Concatenate the first (k + 1) words from scratch.
+//     let prefix = "";
+//     for (let i = 0; i <= k; i++) {
+//       prefix += words[i];
+//     }
+
+//     // Check if the built prefix matches the target string s.
+//     if (prefix === s) {
+//       return true;
+//     }
+//   }
+
+//   return false;
+// }
+
+// Optimized Approach using Two Pointers
 function isPrefixString(s: string, words: string[]): boolean {
-  for (let k = 0; k < words.length; k++) {
-    // Concatenate the first (k + 1) words from scratch.
-    let prefix = "";
-    for (let i = 0; i <= k; i++) {
-      prefix += words[i];
+  // Track the current character position in string s.
+  let sIndex = 0;
+
+  for (const word of words) {
+    for (let i = 0; i < word.length; i++) {
+      // Fail early if s ends mid-word or if characters do not match.
+      if (sIndex >= s.length || s[sIndex] !== word[i]) {
+        return false;
+      }
+
+      sIndex++;
     }
 
-    // Check if the built prefix matches the target string s.
-    if (prefix === s) {
+    // If s is completely matched right at the end of a word, return true.
+    if (sIndex === s.length) {
       return true;
     }
   }
 
+  // If all words are exhausted and s is still not fully matched, return false.
   return false;
 }
-
 // Example usage:
 const s1 = "iloveleetcode";
 const words1 = ["i", "love", "leetcode", "apples"];
