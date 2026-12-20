@@ -54,6 +54,25 @@ Constraints:
 Follow-up: Could you find a solution with O(n) time complexity?
  */
 
+// Option 3: Brute Force Approach (O(n^2) time complexity)
+function subArrayRanges(nums: number[]): number {
+  const n = nums.length;
+  let sum = 0;
+
+  for (let i = 0; i < n; i++) {
+    let min = nums[i];
+    let max = nums[i];
+    for (let j = i + 1; j < n; j++) {
+      const cur = nums[j];
+      if (cur < min) min = cur;
+      else if (cur > max) max = cur;
+      sum += max - min;
+    }
+  }
+
+  return sum;
+}
+
 // Option 1: Using Monotonic Stack to find Previous and Next Greater/Smaller Elements
 // const subArrayRanges = function (nums: number[]): number {
 //   const n = nums.length;
@@ -141,37 +160,37 @@ Follow-up: Could you find a solution with O(n) time complexity?
 // };
 
 // Option 2: Using Monotonic Stack to find Previous and Next Greater/Smaller Elements (Optimized)
-function subArrayRanges(nums: number[]): number {
-  const n = nums.length;
-  const stack: number[] = [];
-  let top = -1;
-  let sum = 0;
+// function subArrayRanges(nums: number[]): number {
+//   const n = nums.length;
+//   const stack: number[] = [];
+//   let top = -1;
+//   let sum = 0;
 
-  // 1. Subarray Minimums er contribution minus korbo
-  for (let i = 0; i <= n; i++) {
-    const cur = i === n ? -Infinity : nums[i];
-    while (top !== -1 && nums[stack[top]] >= cur) {
-      const mid = stack[top--];
-      const left = top === -1 ? -1 : stack[top];
-      sum -= nums[mid] * (mid - left) * (i - mid);
-    }
-    if (i < n) stack[++top] = i;
-  }
+//   // 1. Subarray Minimums er contribution minus korbo
+//   for (let i = 0; i <= n; i++) {
+//     const cur = i === n ? -Infinity : nums[i];
+//     while (top !== -1 && nums[stack[top]] >= cur) {
+//       const mid = stack[top--];
+//       const left = top === -1 ? -1 : stack[top];
+//       sum -= nums[mid] * (mid - left) * (i - mid);
+//     }
+//     if (i < n) stack[++top] = i;
+//   }
 
-  // 2. Subarray Maximums er contribution plus korbo (ekoi stack reuse)
-  top = -1;
-  for (let i = 0; i <= n; i++) {
-    const cur = i === n ? Infinity : nums[i];
-    while (top !== -1 && nums[stack[top]] <= cur) {
-      const mid = stack[top--];
-      const left = top === -1 ? -1 : stack[top];
-      sum += nums[mid] * (mid - left) * (i - mid);
-    }
-    if (i < n) stack[++top] = i;
-  }
+//   // 2. Subarray Maximums er contribution plus korbo (ekoi stack reuse)
+//   top = -1;
+//   for (let i = 0; i <= n; i++) {
+//     const cur = i === n ? Infinity : nums[i];
+//     while (top !== -1 && nums[stack[top]] <= cur) {
+//       const mid = stack[top--];
+//       const left = top === -1 ? -1 : stack[top];
+//       sum += nums[mid] * (mid - left) * (i - mid);
+//     }
+//     if (i < n) stack[++top] = i;
+//   }
 
-  return sum;
-}
+//   return sum;
+// }
 
 // Example usage:
 const nums1 = [1, 2, 3];
