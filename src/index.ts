@@ -101,7 +101,7 @@
 // import "./twoPointer/leetcode/easy/getCommon";
 // import "./twoPointer/leetcode/easy/isPalindrome";
 // import "./twoPointer/leetcode/easy/firstMatchingIndex";
-import "./twoPointer/leetcode/easy/isPrefixString";
+// import "./twoPointer/leetcode/easy/isPrefixString";
 // import "./twoPointer/leetcode/medium/nextGreaterElement";
 // import "./twoPointer/leetcode/medium/intervalIntersection";
 // import "./twoPointer/leetcode/medium/partitionLabels";
@@ -151,7 +151,7 @@ import "./twoPointer/leetcode/easy/isPrefixString";
 // import "./stack/leetcode/medium/StockSpanner";
 // import "./stack/leetcode/medium/sumSubarrayMins";
 // import "./stack/leetcode/medium/nextGreaterElements";
-// import "./stack/leetcode/medium/subArrayRanges";
+import "./stack/leetcode/medium/subArrayRanges";
 // import "./stack/leetcode/medium/dailyTemperatures.ts";
 // import "./stack/leetcode/medium/MinStack";
 // import "./stack/leetcode/medium/canReach";
