@@ -687,7 +687,7 @@
 // import "./dp/leetcode/hard/maxSelectedElements";
 // import "./dp/leetcode/hard/minimumChanges";
 // import "./dp/leetcode/hard/countPyramids";
-import "./dp/leetcode/hard/possiblyEquals";
+// import "./dp/leetcode/hard/possiblyEquals";
 // import "./dp/leetcode/medium/maximumProfit";
 // import "./dp/leetcode/medium/maximumAmount";
 // import "./dp/leetcode/medium/findMaxForm";
@@ -778,6 +778,7 @@ import "./dp/leetcode/hard/possiblyEquals";
 // import "./greedy/leetcode/easy/maxDistance";
 // import "./greedy/leetcode/easy/minimumCost";
 // import "./greedy/leetcode/easy/minimumPushes";
+import "./greedy/leetcode/easy/minDeletion";
 // ! Greedy Algorithm end
 /**********************************************/
 
