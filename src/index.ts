@@ -641,6 +641,7 @@
 // import "./math/leetcode/medium/checkOverlap";
 // import "./math/leetcode/medium/minMoves";
 // import "./math/leetcode/medium/minMoves2";
+import "./math/leetcode/medium/bulbSwitch";
 // import "./math/leetcode/hard/minOperations";
 // import "./math/leetcode/hard/stoneGameV";
 // import "./math/leetcode/hard/stoneGameIII";
@@ -688,7 +689,7 @@
 // import "./dp/leetcode/hard/minimumChanges";
 // import "./dp/leetcode/hard/countPyramids";
 // import "./dp/leetcode/hard/possiblyEquals";
-import "./dp/leetcode/hard/appealSum";
+// import "./dp/leetcode/hard/appealSum";
 // import "./dp/leetcode/medium/maximumProfit";
 // import "./dp/leetcode/medium/maximumAmount";
 // import "./dp/leetcode/medium/findMaxForm";
