@@ -591,6 +591,7 @@
 // import "./bit-manipulation/leetcode/medium/minMoves";
 // import "./bit-manipulation/leetcode/medium/sortPermutation";
 // import "./bit-manipulation/leetcode/medium/minCost";
+import "./bit-manipulation/leetcode/medium/flipLights";
 // ! Bit Manipulation end
 /**********************************************/
 
@@ -641,7 +642,7 @@
 // import "./math/leetcode/medium/checkOverlap";
 // import "./math/leetcode/medium/minMoves";
 // import "./math/leetcode/medium/minMoves2";
-import "./math/leetcode/medium/bulbSwitch";
+// import "./math/leetcode/medium/bulbSwitch";
 // import "./math/leetcode/hard/minOperations";
 // import "./math/leetcode/hard/stoneGameV";
 // import "./math/leetcode/hard/stoneGameIII";
