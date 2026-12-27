@@ -883,7 +883,8 @@
 // import "./simulation/leetcode/easy/reverseDegree";
 // import "./simulation/leetcode/easy/digitSum";
 // import "./simulation/leetcode/easy/canAliceWin";
-import "./simulation/leetcode/easy/toggleLightBulbs";
+// import "./simulation/leetcode/easy/toggleLightBulbs";
+import "./simulation/leetcode/easy/trafficSignal";
 // import "./simulation/leetcode/medium/Robot";
 // import "./simulation/leetcode/medium/rotateGrid";
 // import "./simulation/leetcode/medium/processStr";
