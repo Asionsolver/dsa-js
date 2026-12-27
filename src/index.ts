@@ -591,7 +591,7 @@
 // import "./bit-manipulation/leetcode/medium/minMoves";
 // import "./bit-manipulation/leetcode/medium/sortPermutation";
 // import "./bit-manipulation/leetcode/medium/minCost";
-import "./bit-manipulation/leetcode/medium/flipLights";
+// import "./bit-manipulation/leetcode/medium/flipLights";
 // ! Bit Manipulation end
 /**********************************************/
 
@@ -883,6 +883,7 @@ import "./bit-manipulation/leetcode/medium/flipLights";
 // import "./simulation/leetcode/easy/reverseDegree";
 // import "./simulation/leetcode/easy/digitSum";
 // import "./simulation/leetcode/easy/canAliceWin";
+import "./simulation/leetcode/easy/toggleLightBulbs";
 // import "./simulation/leetcode/medium/Robot";
 // import "./simulation/leetcode/medium/rotateGrid";
 // import "./simulation/leetcode/medium/processStr";
