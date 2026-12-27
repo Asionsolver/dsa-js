@@ -47,29 +47,51 @@ Constraints:
 */
 
 // Brute force solution with linear search and sorting
+// function toggleLightBulbs(bulbs: number[]): number[] {
+//   // Store the list of light bulbs that are currently on.
+//   const onBulbs: number[] = [];
+
+//   for (const bulb of bulbs) {
+//     // Search linearly to check whether this bulb is already on.
+//     const index = onBulbs.indexOf(bulb);
+
+//     if (index !== -1) {
+//       // If it is already on, remove it to switch it off.
+//       onBulbs.splice(index, 1);
+//     } else {
+//       // If it is off, add it to switch it on.
+//       onBulbs.push(bulb);
+//     }
+//   }
+
+//   // Sort the remaining on bulbs in ascending order before returning.
+//   onBulbs.sort((a, b) => a - b);
+
+//   return onBulbs;
+// }
+
+// Optimized solution using a boolean array to track the state of each bulb
 function toggleLightBulbs(bulbs: number[]): number[] {
-  // Store the list of light bulbs that are currently on.
-  const onBulbs: number[] = [];
+    // Create a boolean array for bulb numbers 1 to 100, all initially off (false).
+    const isOn: boolean[] = new Array(101).fill(false);
 
-  for (const bulb of bulbs) {
-    // Search linearly to check whether this bulb is already on.
-    const index = onBulbs.indexOf(bulb);
-
-    if (index !== -1) {
-      // If it is already on, remove it to switch it off.
-      onBulbs.splice(index, 1);
-    } else {
-      // If it is off, add it to switch it on.
-      onBulbs.push(bulb);
+    // Toggle the state of each bulb mentioned in the input array.
+    for (const bulb of bulbs) {
+        isOn[bulb] = !isOn[bulb];
     }
-  }
 
-  // Sort the remaining on bulbs in ascending order before returning.
-  onBulbs.sort((a, b) => a - b);
+    const result: number[] = [];
 
-  return onBulbs;
+    // Traverse from 1 to 100 so the result is naturally sorted in ascending order.
+    for (let bulbNumber = 1; bulbNumber <= 100; bulbNumber++) {
+        // Collect only the bulbs that remain on at the end.
+        if (isOn[bulbNumber]) {
+            result.push(bulbNumber);
+        }
+    }
+
+    return result;
 }
-
 // Example usage:
 const bulbs1 = [10, 30, 20, 10];
 console.log(toggleLightBulbs(bulbs1)); // Output: [20, 30]
