@@ -40,6 +40,30 @@ Constraints:
 */
 
 // Brute Force Approach
+// function trafficSignal(timer: number): string {
+//   // Check exact match for Green signal.
+//   if (timer === 0) {
+//     return "Green";
+//   }
+
+//   // Check exact match for Orange signal.
+//   if (timer === 30) {
+//     return "Orange";
+//   }
+
+//   // Exhaustively check every integer in the valid Red range (31 to 90).
+//   for (let second = 31; second <= 90; second++) {
+//     // Return Red as soon as timer matches a second in the range.
+//     if (timer === second) {
+//       return "Red";
+//     }
+//   }
+
+//   // Return Invalid if none of the valid conditions matched.
+//   return "Invalid";
+// }
+
+// Optimize Approach
 function trafficSignal(timer: number): string {
   // Check exact match for Green signal.
   if (timer === 0) {
@@ -62,7 +86,6 @@ function trafficSignal(timer: number): string {
   // Return Invalid if none of the valid conditions matched.
   return "Invalid";
 }
-
 // Example Usages
 console.log(trafficSignal(60)); // Output: "Red"
 console.log(trafficSignal(5)); // Output: "Invalid"
