@@ -737,6 +737,7 @@
 // import "./greedy/leetcode/hard/smallestNumber";
 // import "./greedy/leetcode/hard/maxSum";
 // import "./greedy/leetcode/hard/smallestNumber";
+import "./greedy/leetcode/hard/maxProfit";
 // import "./greedy/leetcode/medium/minDeletionSize";
 // import "./greedy/leetcode/medium/findOriginalArray";
 // import "./greedy/leetcode/medium/canReorderDoubled";
