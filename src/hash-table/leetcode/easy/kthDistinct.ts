@@ -42,34 +42,65 @@ arr[i] consists of lowercase English letters.
 */
 
 // Brute force solution with O(n^2) time complexity and O(1) space complexity
+// function kthDistinct(arr: string[], k: number): string {
+//   // Track how many distinct strings have been found so far.
+//   let distinctCount = 0;
+
+//   for (let i = 0; i < arr.length; i++) {
+//     let isDistinct = true;
+
+//     // Scan the entire array to check if arr[i] appears at any other index.
+//     for (let j = 0; j < arr.length; j++) {
+//       if (i !== j && arr[i] === arr[j]) {
+//         isDistinct = false;
+//         // Stop early once a duplicate is found.
+//         break;
+//       }
+//     }
+
+//     // Increment count if the current string appears only once.
+//     if (isDistinct) {
+//       distinctCount++;
+
+//       // Return immediately when we reach the kth distinct string.
+//       if (distinctCount === k) {
+//         return arr[i];
+//       }
+//     }
+//   }
+
+//   // Return an empty string if fewer than k distinct strings exist.
+//   return "";
+// }
+
+// Optimized solution with O(n) time complexity and O(n) space complexity
 function kthDistinct(arr: string[], k: number): string {
-  // Track how many distinct strings have been found so far.
+  // Store the frequency of each string for O(1) average lookup.
+  const frequencyMap = new Map<string, number>();
+
+  // First pass: count how many times each string appears in the array.
+  for (const str of arr) {
+    const currentCount = frequencyMap.get(str) ?? 0;
+    frequencyMap.set(str, currentCount + 1);
+  }
+
+  // Track the number of distinct strings seen in original order.
   let distinctCount = 0;
 
-  for (let i = 0; i < arr.length; i++) {
-    let isDistinct = true;
-
-    // Scan the entire array to check if arr[i] appears at any other index.
-    for (let j = 0; j < arr.length; j++) {
-      if (i !== j && arr[i] === arr[j]) {
-        isDistinct = false;
-        // Stop early once a duplicate is found.
-        break;
-      }
-    }
-
-    // Increment count if the current string appears only once.
-    if (isDistinct) {
+  // Second pass: traverse in original order to find the kth distinct string.
+  for (const str of arr) {
+    // Only strings with frequency exactly 1 are distinct.
+    if (frequencyMap.get(str) === 1) {
       distinctCount++;
 
-      // Return immediately when we reach the kth distinct string.
+      // Return immediately once the kth distinct string is found.
       if (distinctCount === k) {
-        return arr[i];
+        return str;
       }
     }
   }
 
-  // Return an empty string if fewer than k distinct strings exist.
+  // Return an empty string if there are fewer than k distinct strings.
   return "";
 }
 
