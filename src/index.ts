@@ -330,6 +330,7 @@
 // import "./hash-table/leetcode/easy/missingMultiple";
 // import "./hash-table/leetcode/easy/romanToInt";
 // import "./hash-table/leetcode/easy/sumCounts";
+import "./hash-table/leetcode/easy/kthDistinct";
 // import "./hash-table/leetcode/medium/maxSubarraySum";
 // import "./hash-table/leetcode/medium/countPalindromicSubsequence";
 // import "./hash-table/leetcode/medium/digArtifacts";
