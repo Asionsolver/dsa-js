@@ -33,26 +33,41 @@ The given edges represent a valid star graph.
 */
 
 // Brute Force Approach
+// function findCenter(edges: number[][]): number {
+//   // Store the degree (number of connections) of each node.
+//   const degreeMap = new Map<number, number>();
+//   const totalEdges = edges.length;
+
+//   // Traverse all edges and count how many times each node appears.
+//   for (const [u, v] of edges) {
+//     degreeMap.set(u, (degreeMap.get(u) ?? 0) + 1);
+//     degreeMap.set(v, (degreeMap.get(v) ?? 0) + 1);
+//   }
+
+//   // The center node connects to every other node, so its degree equals totalEdges (n - 1).
+//   for (const [node, degree] of degreeMap.entries()) {
+//     if (degree === totalEdges) {
+//       return node;
+//     }
+//   }
+
+//   // Unreachable for a valid star graph.
+//   return -1;
+// }
+
+// Optimized Approach
 function findCenter(edges: number[][]): number {
-  // Store the degree (number of connections) of each node.
-  const degreeMap = new Map<number, number>();
-  const totalEdges = edges.length;
+  const [firstNode, secondNode] = edges[0];
+  const [otherFirst, otherSecond] = edges[1];
 
-  // Traverse all edges and count how many times each node appears.
-  for (const [u, v] of edges) {
-    degreeMap.set(u, (degreeMap.get(u) ?? 0) + 1);
-    degreeMap.set(v, (degreeMap.get(v) ?? 0) + 1);
+  // Since the center node appears in every edge, the common node
+  // between the first two edges must be the center.
+  if (firstNode === otherFirst || firstNode === otherSecond) {
+    return firstNode;
   }
 
-  // The center node connects to every other node, so its degree equals totalEdges (n - 1).
-  for (const [node, degree] of degreeMap.entries()) {
-    if (degree === totalEdges) {
-      return node;
-    }
-  }
-
-  // Unreachable for a valid star graph.
-  return -1;
+  // If firstNode is not in the second edge, secondNode must be the center.
+  return secondNode;
 }
 
 // Example usage:
