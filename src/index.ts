@@ -521,7 +521,7 @@
 // import "./graph/graphMatrix";
 // import "./graph/bfs";
 // import "./graph/dfs";
-import "./graph/leetcode/easy/findCenter";
+// import "./graph/leetcode/easy/findCenter";
 // import "./graph/leetcode/medium/processQueries";
 // import "./graph/leetcode/medium/minimumCost";
 // import "./graph/leetcode/medium/pacificAtlantic";
@@ -803,6 +803,7 @@ import "./greedy/leetcode/hard/maxProfit";
 // import "./binary-search/leetcode/easy/countNegatives";
 // import "./binary-search/leetcode/easy/nextGreatestLetter";
 // import "./binary-search/leetcode/easy/nextGreatestLetter";
+import "./binary-search/leetcode/easy/solution";
 // import "./binary-search/leetcode/hard/latestDayToCross";
 // import "./binary-search/leetcode/hard/swimInWater";
 // import "./binary-search/leetcode/hard/separateSquares";
